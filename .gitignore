@@ -1,0 +1,8 @@
+# .gitignore - Windows gecko wiki settings
+
+#files to ignore
+
+#directories to ignore
+.bin/
+.docs
+.notes/
