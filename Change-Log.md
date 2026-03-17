@@ -1,7 +1,8 @@
 
-## Change log
+**All notable changes to Windows gecko are documented on this page.** The format is based on [Keep a Changelog](https://keepachangelog.com/) and this project adheres to [Semantic Versioning](https://semver.org/).
 
-All notable changes to Windows gecko are documented on this page. The format is based on [Keep a Changelog](https://keepachangelog.com/) and this project adheres to [Semantic Versioning](https://semver.org/).
+> [!NOTE]
+> Versions prior to 1.5.2 originally used 4-segment numbering. These have been retroactively mapped to Semantic Versioning (MAJOR.MINOR.PATCH) based on the nature of each release.
 
 ---
 
@@ -25,16 +26,16 @@ All notable changes to Windows gecko are documented on this page. The format is 
 
 > Placeholder regions have been added to the script for the following modules. These are not yet functional and are included for transparency on what is coming.
 
-- **WindowsConfig** module - configure Windows using WinGet Configuration
+- **windowsConfig** module - configure Windows using WinGet Configuration
 - **windowsGroups** module - configure local group memberships
-- **WindowsScheduledTasks** module - configure/reconfigure Windows Scheduled Tasks
+- **windowsScheduledTasks** module - configure/reconfigure Windows Scheduled Tasks
 
 #### Changed
 
 - Complete script restructuring - functions renamed: `fLogContent` to `Write-Log`, `fRegistryItem` to `Set-RegistryItem`
 - Target platform updated from Windows 10 22H2 to Windows 11 24H2
-- **WindowsBranding** module status changed from PREVIEW to fully available
-- **WindowsGroups** module status changed from "Coming soon" to "In review"
+- **windowsBranding** module status changed from PREVIEW to fully available
+- **windowsGroups** module status changed from "Coming soon" to "In review"
 - Improved error handling with consistent `try/catch/finally` pattern and `Write-Log -Severity` levels
 - Allman brace style adopted consistently throughout the script
 - Region naming convention standardized to camelCase matching JSON config keys
@@ -57,11 +58,11 @@ All notable changes to Windows gecko are documented on this page. The format is 
 
 ---
 
-### Version 1.0.2.2 - 2024-06-14
+### Version 1.2.3 - 2024-06-14
 
 #### Added
 
-- **WindowsBranding** module implemented - configure OEM Information and Windows Registration (PREVIEW)
+- **windowsBranding** module implemented - configure OEM Information and Windows Registration (PREVIEW)
 - Cloud-hosted configuration file support - `configFile` now accepts HTTPS URLs
 - Cloud-hosted asset file download support for the windowsFiles module
 - NTP Server configuration added to windowsTCR (`setNTPServer`, `setNTPServerPeerlist`)
@@ -71,7 +72,7 @@ All notable changes to Windows gecko are documented on this page. The format is 
 
 #### Changed
 
-- WindowsBranding status changed from "Coming soon" to "PREVIEW"
+- windowsBranding status changed from "Coming soon" to "PREVIEW"
 - Improved error handling for configuration file loading with separate local/cloud paths
 - Updated README prose and wording for clarity
 - CID parameter example updated from `da-DK` to `DEN` format
@@ -83,7 +84,7 @@ All notable changes to Windows gecko are documented on this page. The format is 
 
 ---
 
-### Version 1.0.1.6 - 2023-12-18
+### Version 1.0.0 - 2023-12-18
 
 #### Added
 
@@ -102,7 +103,7 @@ All notable changes to Windows gecko are documented on this page. The format is 
 
 ---
 
-### Version 1.0.1.5 - 2023-12-04
+### Version 0.9.4 - 2023-12-04
 
 #### Fixed
 
@@ -110,7 +111,7 @@ All notable changes to Windows gecko are documented on this page. The format is 
 
 ---
 
-### Version 0.9.9.9 - 2023-10-08
+### Version 0.9.1 - 2023-10-08
 
 #### Fixed
 
@@ -118,20 +119,20 @@ All notable changes to Windows gecko are documented on this page. The format is 
 
 ---
 
-### Version 0.9.9.8 - 2023-03-28
+### Version 0.9.0 - 2023-03-28
 
 #### Added
 
 - Initial public release - transition from Windows rhythm script
-- WindowsApps module - remove Windows In-box Apps and Store Apps
-- WindowsFeatures module - enable and/or disable Windows features and optional features
-- WindowsFiles module - copy files to device from payload package
-- WindowsRegistry module - modify Windows registry entries (add, change, and remove)
-- WindowsRun module - run local executables and/or download and run executables
-- WindowsServices module - configure/reconfigure Windows Services
-- WindowsTCR module - Windows Time zone, Culture, and Regional settings manager (PREVIEW)
+- windowsApps module - remove Windows In-box Apps and Store Apps
+- windowsFeatures module - enable and/or disable Windows features and optional features
+- windowsFiles module - copy files to device from payload package
+- windowsRegistry module - modify Windows registry entries (add, change, and remove)
+- windowsRun module - run local executables and/or download and run executables
+- windowsServices module - configure/reconfigure Windows Services
+- windowsTCR module - Windows Time zone, Culture, and Regional settings manager (PREVIEW)
 - Sample configuration files
 
 ---
 
-*Page revised: March 4, 2026*
+*Page revised: March 17, 2026*
