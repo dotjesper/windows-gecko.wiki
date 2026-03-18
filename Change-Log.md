@@ -20,6 +20,8 @@
 - Full [PowerShell Constrained Language Mode](https://learn.microsoft.com/powershell/module/microsoft.powershell.core/about/about_language_modes "PowerShell Language Modes") (CLM) compatibility
 - Early-out pattern for feature modules to skip no-op or unsupported items before expensive API calls
 - `minOSbuild` / `maxOSbuild` gating with 5-digit Windows build numbers across feature modules
+- `Set-StrictMode -Version Latest` enforced in the `begin` block for stricter runtime variable and property checking
+- Explicit `Import-Module` calls for `Appx` and `Dism` modules before windowsApps and windowsFeatures processing, with `-ErrorAction SilentlyContinue` to handle environments where the modules are unavailable
 - Network connectivity probe in environment logging - configurable via `runConditions.networkProbe` and `runConditions.networkProbeCount`. Uses the Windows NCSI endpoint to measure latency and report a connectivity rating (Fast, Moderate, Slow). Disabled by default
 
 #### In development
@@ -48,6 +50,7 @@
 #### Fixed
 
 - NTP Server configuration in windowsTCR module
+- NTP Server peer list trimming replaced `.trim()` method call with `-replace` operator for CLM compatibility
 
 #### Breaking changes
 
@@ -135,4 +138,4 @@
 
 ---
 
-*Page revised: March 17, 2026*
+*Page revised: March 18, 2026*
